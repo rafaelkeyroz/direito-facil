@@ -1,0 +1,276 @@
+/* ---------- Cores e base ---------- */
+:root {
+  --azul: #1f4e8c;
+  --azul-escuro: #163a69;
+  --amarelo: #f5c518;
+  --fundo: #f4f6fa;
+  --cartao: #ffffff;
+  --texto: #1d2430;
+  --texto-suave: #4a5568;
+  --borda: #dde3ec;
+  --tamanho-fonte: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: var(--tamanho-fonte);
+  line-height: 1.6;
+  background: var(--fundo);
+  color: var(--texto);
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Contorno visível para quem navega pelo teclado */
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 2px;
+}
+
+/* ---------- Barra de acessibilidade ---------- */
+.acessibilidade {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 8px 16px;
+  background: var(--azul-escuro);
+}
+
+.acessibilidade button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #ffffff80;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: 16px;
+}
+
+/* ---------- Topo ---------- */
+.topo {
+  background: var(--azul);
+  color: #fff;
+  text-align: center;
+  padding: 40px 16px 56px;
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 2.4em;
+}
+
+.topo h1 span {
+  color: var(--amarelo);
+}
+
+.topo p {
+  margin: 4px 0 0;
+  opacity: 0.9;
+}
+
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ---------- Busca ---------- */
+.busca {
+  background: var(--cartao);
+  margin-top: -32px;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.busca label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.busca input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 1em;
+  border: 2px solid var(--borda);
+  border-radius: 8px;
+}
+
+.busca input:focus {
+  border-color: var(--azul);
+}
+
+.tema-detectado {
+  margin: 12px 0 0;
+  min-height: 1.6em;
+  color: var(--azul);
+  font-weight: 600;
+}
+
+/* ---------- Filtro de temas ---------- */
+.temas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 16px;
+}
+
+.temas button {
+  background: var(--cartao);
+  color: var(--azul);
+  border: 2px solid var(--azul);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 0.85em;
+}
+
+.temas button.ativo {
+  background: var(--azul);
+  color: #fff;
+}
+
+/* ---------- Cartões de direitos ---------- */
+.resultados {
+  display: grid;
+  gap: 16px;
+}
+
+.cartao {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-left: 6px solid var(--amarelo);
+  border-radius: 10px;
+  padding: 20px 24px;
+}
+
+.cartao .etiqueta {
+  display: inline-block;
+  background: #e8eef8;
+  color: var(--azul);
+  font-size: 0.75em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 2px 10px;
+  border-radius: 4px;
+}
+
+.cartao h2 {
+  margin: 8px 0;
+  font-size: 1.25em;
+  color: var(--azul-escuro);
+}
+
+.cartao .simples {
+  margin: 0 0 12px;
+}
+
+.cartao .o-que-fazer {
+  background: #fff8dc;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 0 0 12px;
+}
+
+.cartao details {
+  color: var(--texto-suave);
+  font-size: 0.9em;
+  margin-bottom: 12px;
+}
+
+.cartao summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--azul);
+}
+
+.cartao blockquote {
+  margin: 8px 0 0;
+  padding-left: 12px;
+  border-left: 3px solid var(--borda);
+  font-style: italic;
+}
+
+.btn-ouvir {
+  background: var(--azul);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 0.9em;
+}
+
+.btn-ouvir:hover {
+  background: var(--azul-escuro);
+}
+
+.sem-resultado {
+  text-align: center;
+  color: var(--texto-suave);
+  padding: 24px;
+}
+
+/* ---------- Aviso e rodapé ---------- */
+.aviso {
+  margin: 32px 0;
+  padding: 16px 20px;
+  background: #fdecea;
+  border-left: 6px solid #c0392b;
+  border-radius: 8px;
+  font-size: 0.9em;
+}
+
+.rodape {
+  text-align: center;
+  font-size: 0.8em;
+  color: var(--texto-suave);
+  padding: 24px 16px 40px;
+}
+
+/* ---------- Modo alto contraste ---------- */
+body.alto-contraste {
+  --azul: #ffff00;
+  --azul-escuro: #000000;
+  --amarelo: #ffff00;
+  --fundo: #000000;
+  --cartao: #000000;
+  --texto: #ffffff;
+  --texto-suave: #ffffff;
+  --borda: #ffffff;
+}
+
+body.alto-contraste .topo {
+  color: #000;
+}
+
+body.alto-contraste .topo h1 span {
+  color: #000;
+}
+
+body.alto-contraste .cartao .etiqueta,
+body.alto-contraste .cartao .o-que-fazer,
+body.alto-contraste .aviso {
+  background: #000;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+body.alto-contraste .btn-ouvir,
+body.alto-contraste .temas button.ativo {
+  color: #000;
+}
+
+body.alto-contraste .busca input {
+  background: #000;
+  color: #fff;
+}

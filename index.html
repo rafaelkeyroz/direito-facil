@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direito Fácil: seus direitos em linguagem simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de acessibilidade -->
+  <div class="acessibilidade" aria-label="Opções de acessibilidade">
+    <button id="diminuir-fonte" aria-label="Diminuir letra">A-</button>
+    <button id="aumentar-fonte" aria-label="Aumentar letra">A+</button>
+    <button id="contraste" aria-pressed="false">Alto contraste</button>
+  </div>
+
+  <header class="topo">
+    <h1>Direito <span>Fácil</span></h1>
+    <p>A lei sem juridiquês, do jeito que a gente fala.</p>
+  </header>
+
+  <main>
+    <!-- Busca -->
+    <section class="busca">
+      <label for="campo-busca">Conta pra gente: o que aconteceu?</label>
+      <input
+        type="search"
+        id="campo-busca"
+        placeholder="Ex.: me mandaram embora, o policial me bateu, pegaram meu celular..."
+        autocomplete="off"
+      >
+      <p id="tema-detectado" class="tema-detectado" aria-live="polite"></p>
+    </section>
+
+    <!-- Filtro por tema -->
+    <nav id="temas" class="temas" aria-label="Filtrar por tema"></nav>
+
+    <!-- Resultados -->
+    <section id="resultados" class="resultados" aria-live="polite"></section>
+
+    <!-- Aviso -->
+    <aside class="aviso">
+      <strong>Importante:</strong> este site é informativo e não substitui a orientação de um advogado.
+      Se você não pode pagar, procure a <strong>Defensoria Pública</strong> do seu estado: o atendimento é gratuito.
+    </aside>
+  </main>
+
+  <footer class="rodape">
+    Protótipo acadêmico, Experiência Prática, Unidade 4. Fontes: Constituição Federal de 1988, CLT e Código de Defesa do Consumidor.
+  </footer>
+
+  <script src="dados.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
